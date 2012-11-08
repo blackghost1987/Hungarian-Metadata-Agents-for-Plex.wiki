@@ -4,8 +4,8 @@
   * Windows
      * A szerver óra melletti ikonján jobb gombbal kattintva "Open Plug-ins Folder" opciót kiválasztva megnyílik a plugins könyvtára a Sajátgépben
      * Egyébként az Application Data-ban kell keresni:
-        * Windows XP: _C:\Documents and Settings\***Your User Name***\Local Settings\Application Data\Plex Media Server\Plug-ins_
-        * Windows Vista/7: _C:\Users\***Your User Name***\AppData\Local\Plex Media Server\Plug-ins_
+        * Windows XP: _C:\Documents and Settings\---Your User Name---\Local Settings\Application Data\Plex Media Server\Plug-ins_
+        * Windows Vista/7: _C:\Users\---Your User Name---\AppData\Local\Plex Media Server\Plug-ins_
   * Mac
      * A plugin könyvtár helye: _~/Library/Application Support/Plex Media Server/Plug-ins_
   * Synology NAS
