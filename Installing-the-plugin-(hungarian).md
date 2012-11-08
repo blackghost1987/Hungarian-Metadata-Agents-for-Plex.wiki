@@ -1,4 +1,3 @@
-
 ## Telepítés
 
 **1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvahatod:
