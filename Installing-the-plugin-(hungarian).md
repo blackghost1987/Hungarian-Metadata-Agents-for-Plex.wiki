@@ -1,7 +1,7 @@
 ## Tesztelve a következő rendszereken/eszközökön
-Windows XP és Windows 7
-Max OSX 10.8.2
-ReadyNAS Duo v2
+* Windows XP és Windows 7
+* Max OSX 10.8.2
+* ReadyNAS Duo v2
 
 ## Telepítés
 
