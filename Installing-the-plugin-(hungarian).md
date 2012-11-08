@@ -3,11 +3,17 @@
 **1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvahatod:
   * Windows
      * A szerver óra melletti ikonján jobb gombbal kattintva "Open Plug-ins Folder" opciót kiválasztva megnyílik a plugins könyvtára a Sajátgépben
-     * Egyébként valahol az Application Data-ban kell keresni, majd megnézem pontosan és felírom ide
+     * Egyébként az Application Data-ban kell keresni:
+        * Windows XP: C:\Documents and Settings\***Your User Name***\Local Settings\Application Data\Plex Media Server\Plug-ins
+        * Windows Vista/7: C:\Users\***Your User Name***\AppData\Local\Plex Media Server\Plug-ins
   * Mac
-     * Ha minden igaz akkor a ~/Library/Application Support/Plex Media Server -ben lesz a Plug-ins könyvtár
+     * A plugin könyvtár helye: ~/Library/Application Support/Plex Media Server/Plug-ins
   * Synology NAS
-     * még várom a user visszajelzéseket, sajnos erről nincs saját tapasztalatom
+     * A plugin könyvtár helye: /volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins
+     * még várom a user visszajelzéseket hogy hogyan is lehet pontosan elérni
+  * ReadyNAS
+     * A plugin könyvtár helye: /c/.plex/Library/Application Support/Plex Media Server/Plug-ins
+     * FTP-n kell belépni root-ként hogy el tudd érni
 
 **2. lépés:** Töltsd le a zip fájlt a githubról, az alábbi címről: https://github.com/blackghost1987/Port.hu-Metadata-Agent-for-Plex/archive/master.zip Tömörítsd ki valahova, és a Porthu.bundle könyvtárat másold át belőle a Plex plugin könyvtárába. Ekkor elvileg a szerver automatikusan felismeri az új plugint és telepíti, de ha mégsem akkor lehet hogy újra kell indítani.
 
