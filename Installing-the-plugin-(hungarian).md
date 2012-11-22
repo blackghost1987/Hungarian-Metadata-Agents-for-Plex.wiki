@@ -5,7 +5,7 @@
 
 ## Telepítés
 
-**1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvahatod:
+**1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvashatod:
   * Windows
      * A szerver óra melletti ikonján jobb gombbal kattintva "Open Plug-ins Folder" opciót kiválasztva megnyílik a plugins könyvtára a Sajátgépben
      * Egyébként az Application Data-ban kell keresni:
