@@ -2,6 +2,8 @@
 * Windows XP és Windows 7
 * Max OSX 10.8.2
 * ReadyNAS Duo v2
+* Synology NAS
+* CentOS
 
 ## Telepítés
 
