@@ -36,6 +36,6 @@
       * Windows esetén: A _"c:\Program Files\Plex Media Server\"_ könyvtárban a _"Plex Media Scanner.exe"_ fájl
       * Mac esetén: A _"/Applications/Plex Media Server.app/Contents/MacOS/"_ könyvtárban a _"Plex\ Media\ Scanner"_ fájl
       * Lépjünk be a könyvtárba, majd írjuk be a program nevét és utána az alábbi kapcsolók valamelyikét:
-         * --help - a program súgója (pl.: _"Plex Media Scanner.exe" --help_)
-         * --list - a sectionök kilistázása, innen tudhatjuk meg a frissítendő section sorszámát
-         * --refresh --deep --force --section X - frissítési parancs, X helyére a section sorszáma kerül
+         * _"--help"_ - a program súgója (pl.: _"Plex Media Scanner.exe" --help_)
+         * _"--list"_ - a sectionök kilistázása, innen tudhatjuk meg a frissítendő section sorszámát
+         * _"--refresh --deep --force --section X"_ - frissítési parancs, X helyére a section sorszáma kerül
