@@ -35,7 +35,7 @@
 * Ha az összes filmen egyszerre akarod frissíteni az adatokat, akkor két megoldás van:
    * Töröld és add hozzá úrja az egész Library Sectiont. Persze ha a filmjeid kategorizálgatva vannak, meg egyéb adatok vannak hozzá, akkor így elveszik minden.
    * Használd a parancssori felületet, mert azzal egy egész section-re is el lehet indítani a Refresh Metadata parancsot
-      *Ehhez először keressük meg a Plex könyvtárában a parancssorból futtatható programot
+      * Ehhez először keressük meg a Plex könyvtárában a parancssorból futtatható programot
          * Windows esetén: A _"c:\Program Files\Plex\Plex Media Server\"_ könyvtárban a _"Plex Media Scanner.exe"_ fájl
          * Mac esetén: A _"/Applications/Plex Media Server.app/Contents/MacOS/"_ könyvtárban a _"Plex\ Media\ Scanner"_ fájl
       * Majd lépjünk be a könyvtárba, és írjuk be a program nevét és utána az alábbi kapcsolók valamelyikét:
