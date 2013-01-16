@@ -7,6 +7,8 @@
 
 ## Telepítés
 
+**1. lépés:** Töltsd le a zip fájlt a githubról, az alábbi címről: https://github.com/blackghost1987/Port.hu-Metadata-Agent-for-Plex/archive/master.zip Tömörítsd ki valahova.
+
 **1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvashatod:
   * Windows
      * A szerver óra melletti ikonján jobb gombbal kattintva "Open Plug-ins Folder" opciót kiválasztva megnyílik a plugins könyvtára a Sajátgépben
@@ -22,11 +24,11 @@
      * A plugin könyvtár helye: _/c/.plex/Library/Application Support/Plex Media Server/Plug-ins_
      * FTP-n kell belépni root-ként hogy el tudd érni
 
-**2. lépés:** Töltsd le a zip fájlt a githubról, az alábbi címről: https://github.com/blackghost1987/Port.hu-Metadata-Agent-for-Plex/archive/master.zip Tömörítsd ki valahova, és a Porthu.bundle könyvtárat másold át belőle a Plex plugin könyvtárába. Ekkor elvileg a szerver automatikusan felismeri az új plugint és telepíti, de ha mégsem akkor lehet hogy újra kell indítani.
+**3. lépés:** A kitömörített pluginból a Porthu.bundle könyvtárat másold át a Plex plugin könyvtárába. Ekkor elvileg a szerver automatikusan felismeri az új plugint és telepíti, de ha mégsem akkor lehet hogy újra kell indítani.
 
-**3. lépés:** A Media Managerben az Agents menüpontban a FreeBase kategóriában meg kellett hogy jelenjen egy Porthu nevű plugin. Ezt pipáld be, majd húzd fel a kategórián belül a legtetejére, hogy prioritást kapjon az eredeti IMDB-s adatokhoz képest.
+**4. lépés:** A Media Managerben az Agents menüpontban a FreeBase kategóriában meg kellett hogy jelenjen egy Porthu nevű plugin. Ezt pipáld be, majd húzd fel a kategórián belül a legtetejére, hogy prioritást kapjon az eredeti IMDB-s adatokhoz képest.
 
-**4. lépés:** A meglévő Library Section-ök Metadata agent-jét állítsd a Freebase-re, ha eddig nem azon lett volna (Az Edit Section menüben az Advanced gombra kattintva nyílik le, a Primary Metadata Agent legyen a Freebase)
+**5. lépés:** A meglévő Library Section-ök Metadata agent-jét állítsd a Freebase-re, ha eddig nem azon lett volna (Az Edit Section menüben az Advanced gombra kattintva nyílik le, a Primary Metadata Agent legyen a Freebase)
 
 ## Metaadatok frissítése
 * Ha egy adott filmen a Refresh Metadata-ra kattintasz, akkor elvileg frissíti az adatokat. Ha nem akarja frissíteni az adatokat akkor valószínűleg rossz a beállításokban a prioritások sorrendje. Végső esetben nyomd meg az Unmatch majd a Match - Using FreeBase gombokat a film jobb gombos menüjében.
