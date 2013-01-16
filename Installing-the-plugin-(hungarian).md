@@ -34,10 +34,11 @@
 * Ha egy adott filmen a Refresh Metadata-ra kattintasz, akkor elvileg frissíti az adatokat. Ha nem akarja frissíteni az adatokat akkor valószínűleg rossz a beállításokban a prioritások sorrendje. Végső esetben nyomd meg az Unmatch majd a Match - Using FreeBase gombokat a film jobb gombos menüjében.
 * Ha az összes filmen egyszerre akarod frissíteni az adatokat, akkor két megoldás van:
    * Töröld és add hozzá úrja az egész Library Sectiont. Persze ha a filmjeid kategorizálgatva vannak, meg egyéb adatok vannak hozzá, akkor így elveszik minden.
-   * Használd a parancssori felületet, mert azzal egy egész section-re is el lehet indítani a Refresh Metadata parancsot. Ehhez először keressük meg a Plex könyvtárában a parancssorból futtatható programot
-      * Windows esetén: A _"c:\Program Files\Plex\Plex Media Server\"_ könyvtárban a _"Plex Media Scanner.exe"_ fájl
-      * Mac esetén: A _"/Applications/Plex Media Server.app/Contents/MacOS/"_ könyvtárban a _"Plex\ Media\ Scanner"_ fájl
-      * Lépjünk be a könyvtárba, majd írjuk be a program nevét és utána az alábbi kapcsolók valamelyikét:
+   * Használd a parancssori felületet, mert azzal egy egész section-re is el lehet indítani a Refresh Metadata parancsot
+      *Ehhez először keressük meg a Plex könyvtárában a parancssorból futtatható programot
+         * Windows esetén: A _"c:\Program Files\Plex\Plex Media Server\"_ könyvtárban a _"Plex Media Scanner.exe"_ fájl
+         * Mac esetén: A _"/Applications/Plex Media Server.app/Contents/MacOS/"_ könyvtárban a _"Plex\ Media\ Scanner"_ fájl
+      * Majd lépjünk be a könyvtárba, és írjuk be a program nevét és utána az alábbi kapcsolók valamelyikét:
          * _"--help"_ - a program súgója (pl.: _"Plex Media Scanner.exe" --help_)
          * _"--list"_ - a sectionök kilistázása, innen tudhatjuk meg a frissítendő section sorszámát
          * _"--refresh --deep --force --section X"_ - frissítési parancs, X helyére a section sorszáma kerül
