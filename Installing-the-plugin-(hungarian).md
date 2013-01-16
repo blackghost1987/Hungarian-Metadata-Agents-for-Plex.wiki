@@ -32,7 +32,10 @@
 * Ha egy adott filmen a Refresh Metadata-ra kattintasz, akkor elvileg frissíti az adatokat. Ha nem akarja frissíteni az adatokat akkor valószínűleg rossz a beállításokban a prioritások sorrendje. Végső esetben nyomd meg az Unmatch majd a Match - Using FreeBase gombokat a film jobb gombos menüjében.
 * Ha az összes filmen egyszerre akarod frissíteni az adatokat, akkor két megoldás van:
    * Töröld és add hozzá úrja az egész Library Sectiont. Persze ha a filmjeid kategorizálgatva vannak, meg egyéb adatok vannak hozzá, akkor így elveszik minden.
-   * Használd a parancssori felületet, mert azzal egy egész section-re is el lehet indítani a Refresh Metadata parancsot. Az alábbi leírás a Windows-os verzió alapján készült, de gyanítom a Linuxos/Mac-es verziós is hasonló.
-      * A program könyvtárában van egy exe, Plex Media Scanner névre hallgat. Ha a parancssorban elnavigálsz a program könyvtárába, és beírod hogy _"Plex Media Scanner.exe" --help_ akkor kiírja a működését.
-      * A --list kapcsolóval kilistázza a sectionöket, valahogy így: _"Plex Media Scanner.exe" --list_ A frissítendő section számát kell megjegyezni, mert majd ezzel lehet rá hivatkozni.
-      * A --refresh kapcsolóval lehet az egész sectiont frissíteni, valahogy így: _"Plex Media Scanner.exe" --refresh --deep --force --section 4_ A 4-es helyett a section száma jön nyilván.
+   * Használd a parancssori felületet, mert azzal egy egész section-re is el lehet indítani a Refresh Metadata parancsot. Ehhez először keressük meg a Plex könyvtárában a parancssorból futtatható programot
+      * Windows esetén: A _"c:\Program Files\Plex Media Server\"_ könyvtárban a _"Plex Media Scanner.exe"_ fájl
+      * Mac esetén: A _"/Applications/Plex Media Server.app/Contents/MacOS/"_ könyvtárban a _"Plex\ Media\ Scanner"_ fájl
+      * Lépjünk be a könyvtárba, majd írjuk be a program nevét és utána az alábbi kapcsolók valamelyikét:
+         * --help - a program súgója (pl.: _"Plex Media Scanner.exe" --help_)
+         * --list - a sectionök kilistázása, innen tudhatjuk meg a frissítendő section sorszámát
+         * --refresh --deep --force --section X - frissítési parancs, X helyére a section sorszáma kerül
