@@ -9,7 +9,7 @@
 
 **1. lépés:** Töltsd le a zip fájlt a githubról, az alábbi címről: https://github.com/blackghost1987/Port.hu-Metadata-Agent-for-Plex/archive/master.zip Tömörítsd ki valahova.
 
-**1. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvashatod:
+**2. lépés:** Keresd meg a Plex plugin könyvtárát. A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne. A helye eléggé architektúra függő, a különböző esetek alább olvashatod:
   * Windows
      * A szerver óra melletti ikonján jobb gombbal kattintva "Open Plug-ins Folder" opciót kiválasztva megnyílik a plugins könyvtára a Sajátgépben
      * Egyébként az Application Data-ban kell keresni:
