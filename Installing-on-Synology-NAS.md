@@ -23,4 +23,5 @@ Keressük meg a Plex telepítési helyét, valami hasonló útvonalon:
 _/volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins_
 A plugin könyvtárat arról lehet felismerni hogy ilyen "valami.bundle" alakú könyvtárak vannak benne.
 
-# Másoljuk ide a Porthu.bundle és Filmkatalogus.bundle könyvtárakat, és folytassuk a telepítést az útmutató következő lépésével.
+# A Plug-in telepítése
+Másoljuk ide a Porthu.bundle és Filmkatalogus.bundle könyvtárakat, és folytassuk a telepítést az útmutató következő lépésével.
