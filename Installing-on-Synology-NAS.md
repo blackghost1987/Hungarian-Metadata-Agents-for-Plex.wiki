@@ -1,4 +1,7 @@
-A leírás CMG kommentje alapján készült, mely itt található meg: http://novamaxx.comyr.com/plex-filmadatok-magyarul/
+# Képes útmutató
+Az alábbi oldalon található egy részletes, képekkel illusztrált leírás, köszönet érte MaXX-nak és CMG-nek: http://novamaxx.comyr.com/plex-filmadatok-magyarul/
+
+A biztonság kedvéért itt egy szöveges leírás is:
 
 # SSH engedélyezése
 Első lépés hogy engedélyezzük az SSH szolgáltatást a DSM->Vezérlőpult->Terminál oldalon. Vigyázat, ezzel hozzáférést biztosítunk a NAS parancssori felületéhez, így feltétlenül állítsunk be erős jelszót és/vagy helyezzük el a NAS-t tűzfal/router mögött!
