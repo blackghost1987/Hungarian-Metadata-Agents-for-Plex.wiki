@@ -24,13 +24,13 @@
      * A plugin könyvtár helye: _/c/.plex/Library/Application Support/Plex Media Server/Plug-ins_
      * FTP-n kell belépni root-ként hogy el tudd érni
 
-**3. lépés:** A kitömörített pluginból a Porthu.bundle könyvtárat másold át a Plex plugin könyvtárába. Ekkor elvileg a szerver automatikusan felismeri az új plugint és telepíti, de ha mégsem akkor lehet hogy újra kell indítani.
+**3. lépés:** A kitömörített pluginból a Porthu.bundle és/vagy a Filmkatalogus.bundle könyvtárat másold át a Plex plugin könyvtárába. Ekkor elvileg a szerver automatikusan felismeri az új plugint és telepíti, de ha mégsem akkor lehet hogy újra kell indítani.
 
-**4. lépés:** Nyisd meg a Media Manager webes felületét, majd menj a Beállítások menüben az Agents (Ügynökök) fülre. Itt a Filmek / FreeBase kategóriában meg kellett hogy jelenjen egy Porthu nevű plugin. Ezt pipáld be, majd húzd fel a legtetejére, hogy prioritást kapjon az eredeti IMDB-s adatokhoz képest (a jobb oldali négyzeteknél tudod megfogni a húzáshoz).
+**4. lépés:** Nyisd meg a Media Manager webes felületét, majd menj a Beállítások menüben az Agents (Ügynökök) fülre. Itt a Filmek / FreeBase kategóriában meg kellett hogy jelenjen egy Porthu és egy Filmkatalogus nevű plugin. Ezeket pipáld be, majd húzd fel őket a legtetejére, hogy prioritást kapjanak az eredeti IMDB-s adatokhoz képest (a jobb oldali négyzeteknél tudod megfogni a húzáshoz). A két plug-in kiválóan együttműködik, egyszerűen azt húzd feljebb, aminek az adatait fontosabbnak tartod, a második helyen lévő csak akkor fog adatokat szolgáltatni ha az elsőnek nem sikerült.
 
 **5. lépés:** A meglévő film section-jaid (könyvtáraid) beállításaiban (Szerkesztés gomb) kattints a Speciális beállítások megjelneítésére, majd agent-nek (ügynöknek) válaszd a Freebase-t, ha eddig nem azon lett volna.
 
-**6. lépés:** KÉSZ :) Az újonnan hozzáadott filmek már a Port.hu-ról fogják megkapni a címüket és tartalmukat. Ha nem szeretnéd a média könyvtáradat törölni és újra létrehozni, akkor az alábbi módszerek valamelyikével frissítheted a korábban letöltött metaadatokat.
+**6. lépés:** KÉSZ :) Az újonnan hozzáadott filmek már magyar címmel és tartalommal kell hogy megjelenjenek. Ha nem szeretnéd a média könyvtáradat törölni és újra létrehozni, akkor az alábbi módszerek valamelyikével frissítheted a korábban letöltött metaadatokat.
 
 ## Metaadatok frissítése
 * Ha egy adott filmen a Refresh (Frissítés) gombra kattintasz, akkor elvileg frissíti az adatokat. Ha nem akarja frissíteni az adatokat akkor valószínűleg rossz a beállításokban a prioritások sorrendje. Végső esetben nyomd meg az Unmatch (Különböző), majd a Fix Incorrect Match (Hibás találatok javítása) menüben újra keresd meg és válaszd ki a megfelelő filmet.
