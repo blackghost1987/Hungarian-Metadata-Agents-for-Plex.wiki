@@ -19,7 +19,7 @@
      * A plugin könyvtár helye: _~/Library/Application Support/Plex Media Server/Plug-ins_
   * Synology NAS
      * A plugin könyvtár helye: _/volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins_
-     * Elérése kicsit nehézkes, erről egy bővebb leírás itt: [Telepítés Synology NAS-ra](wiki/Installing-on-Synology-NAS)
+     * Elérése kicsit nehézkes, erről egy bővebb leírás itt: [Telepítés Synology NAS-ra](Installing-on-Synology-NAS)
   * ReadyNAS
      * A plugin könyvtár helye: _/c/.plex/Library/Application Support/Plex Media Server/Plug-ins_
      * FTP-n kell belépni root-ként hogy el tudd érni
