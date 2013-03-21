@@ -1,6 +1,6 @@
 ## Tesztelve a következő rendszereken/eszközökön
 * Windows XP és Windows 7
-* Max OSX 10.8.2
+* Max OSX 10.8
 * ReadyNAS Duo v2
 * Synology NAS
 * CentOS
@@ -19,7 +19,7 @@
      * A plugin könyvtár helye: _~/Library/Application Support/Plex Media Server/Plug-ins_
   * Synology NAS
      * A plugin könyvtár helye: _/volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins_
-     * még várom a user visszajelzéseket hogy hogyan is lehet pontosan elérni
+     * Elérése kicsit nehézkes, erről egy bővebb leírás itt: [Telepítés Synology NAS-ra](wiki/Telepítés-Synology-NAS-ra)
   * ReadyNAS
      * A plugin könyvtár helye: _/c/.plex/Library/Application Support/Plex Media Server/Plug-ins_
      * FTP-n kell belépni root-ként hogy el tudd érni
