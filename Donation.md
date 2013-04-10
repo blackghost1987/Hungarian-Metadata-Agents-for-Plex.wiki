@@ -6,6 +6,8 @@ Support the development of the plugin, donate Bitcoins to the addess below
 
 Támogasd a plugin fejlesztését, adományozz Bitcoint a következő címre:
 
+[[bitcoin1B7i3RBg8ZiRgb368vmeTkzdaMtezPLNVk.png]]
+
 `1B7i3RBg8ZiRgb368vmeTkzdaMtezPLNVk`
 
 
