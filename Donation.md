@@ -8,6 +8,7 @@ Támogasd a plugin fejlesztését, adományozz Bitcoint a következő címre:
 
 [[bitcoin1B7i3RBg8ZiRgb368vmeTkzdaMtezPLNVk.png]]
 
+**Address / Cím:**
 `1B7i3RBg8ZiRgb368vmeTkzdaMtezPLNVk`
 
 
