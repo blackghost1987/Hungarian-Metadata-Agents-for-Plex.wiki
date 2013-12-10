@@ -1,7 +1,7 @@
 # Képes útmutató
 Az alábbi oldalon található egy részletes, képekkel illusztrált leírás, köszönet érte MaXX-nak és CMG-nek:
 
-http://novamaxx.comyr.com/plex-filmadatok-magyarul/
+http://ds412plus.wordpress.com/2013/03/19/plex-filmadatok-magyarul/
 
 A biztonság kedvéért itt egy szöveges leírás is:
 
