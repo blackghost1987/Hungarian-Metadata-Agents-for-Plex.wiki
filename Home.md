@@ -15,5 +15,5 @@ This is an agent pack for automatically downloading hungarian metadata for movie
 The only page right now is the hungarian installation guide: [Telepítési útmutató](wiki/Installing-the-plugin-%28hungarian%29)
 
 
-## Buy me a coffee! / Hívj meg egy kávéra!
-[Donation](wiki/Donation)
+## Hívj meg egy kávéra! / Buy me a coffee!
+[Adományozás / Donation](wiki/Donation)
