@@ -6,7 +6,7 @@ Ez a két plugin a Port.hu és a Filmkatalogus.hu adatbázisból tölti le a fil
 
 Részletes telepítési útmutató azoknak, akik nem használtak még Plex plugineket: [Telepítési útmutató](wiki/Installing-the-plugin-%28hungarian%29)
 
-A telepítéssel és használattal kapcsolatos kérdésekre szívesen válaszolok a fenti email címen. Várom az emaileket az esetleges hibákról, fel nem ismert vagy rosszul felismert filmekről is. 
+A telepítéssel és használattal kapcsolatos kérdésekre szívesen válaszolok a profilomban megtalálható email címen. Várom az emaileket az esetleges hibákról, fel nem ismert vagy rosszul felismert filmekről is. 
 
 ### English descrtiption
 
