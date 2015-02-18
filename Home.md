@@ -8,7 +8,7 @@ Részletes telepítési útmutató azoknak, akik nem használtak még Plex plugi
 
 A telepítéssel és használattal kapcsolatos kérdésekre szívesen válaszolok a profilomban megtalálható email címen. Várom az emaileket az esetleges hibákról, fel nem ismert vagy rosszul felismert filmekről is. 
 
-Megjegyzés: A Plex újabb verziói már támogatják a magyar nyelvt a Film szekciók nyelvének kiválasztásánál is. Ez a funkció kiválthatná az általam fejlesztett plugineket, ám a beépített funkció működése eléggé megbízhatatlan. A filmek tartalmát legtöbbször megfelelően letölti, ám a filmek címeit valamilyen okból nem mindig találja meg, így legtöbbjüknél marad az angol verzió, hiába állítjuk be a magyar nyelvet. Emiatt a pluginek használatát még mindig javaslom, hiszen megbízható, magyar forrásból szerzik be az adatokat, és a felhasználói tapasztalatok alapján néhány különleges kivétellel az összes filmet felismerik és adataikat megfelelően beállítják.
+Megjegyzés: A Plex újabb verziói már támogatják a magyar nyelvet a Film szekciók nyelvének kiválasztásánál is. Ez a funkció kiválthatná az általam fejlesztett plugineket, ám a beépített funkció működése eléggé megbízhatatlan. A filmek tartalmát legtöbbször megfelelően letölti, ám a filmek címeit valamilyen okból gyakran nem találja meg, így legtöbbjüknél marad az angol verzió, hiába állítjuk be a magyar nyelvet. Emiatt a pluginek használatát még mindig javaslom, hiszen megbízható, eleve magyar nyelvű forrásból szerzik be az adatokat, és a felhasználói tapasztalatok alapján néhány különleges eset kivételével az összes filmet felismerik és adataikat megfelelően beállítják.
 
 ### English descrtiption
 
